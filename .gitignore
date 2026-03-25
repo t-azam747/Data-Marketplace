@@ -1,0 +1,29 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Soroban/Stellar
+.soroban/
+.stellar/
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db

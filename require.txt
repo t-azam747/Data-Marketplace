@@ -1,0 +1,115 @@
+Build a full-stack decentralized web application called “DataRoyalty – Decentralized Data Marketplace”.
+
+Purpose:
+A blockchain-powered platform where users can upload datasets or digital assets and earn royalties every time someone accesses or purchases their data.
+
+Core Concept:
+Use Stellar Soroban smart contracts (Rust) to manage ownership, access payments, and automatic royalty distribution.
+
+-----------------------------------
+SMART CONTRACT REQUIREMENTS (Rust - Soroban)
+-----------------------------------
+
+Create a Soroban smart contract with the following features:
+
+1. Register Data:
+   - Inputs: owner address, data hash (IPFS or file hash), price per access
+   - Generate unique data ID
+   - Store metadata on-chain
+
+2. Buy Access:
+   - User pays specified amount
+   - Transfer payment to owner
+   - Record usage count
+   - Grant access permission
+
+3. Track Usage:
+   - Maintain number of times data is accessed
+   - Store total earnings per dataset
+
+4. Royalty Distribution:
+   - Automatically transfer payment to owner on each access
+   - Ensure secure and atomic transactions
+
+5. Access Control:
+   - Only paying users can access data
+   - Validate permissions before access
+
+6. Security:
+   - Prevent double spending
+   - Validate user identity
+   - Ensure correct payment amount
+   - Protect against unauthorized access
+
+-----------------------------------
+FRONTEND REQUIREMENTS (React)
+-----------------------------------
+
+Build a modern marketplace UI:
+
+1. Pages:
+   - Home page (intro + featured datasets)
+   - Marketplace (list of datasets)
+   - Upload Data page
+   - Dashboard (creator earnings + stats)
+
+2. Features:
+   - Connect Stellar wallet (Freighter)
+   - Upload dataset (store file off-chain, save hash on-chain)
+   - Set price per access
+   - Browse datasets
+   - Buy access to data
+   - View purchased datasets
+   - Display usage count and earnings
+
+3. UI Design:
+   - Dark theme with premium SaaS look
+   - Card-based layout for datasets
+   - Earnings graph for creators
+   - Smooth animations (Framer Motion)
+   - Clean, responsive design
+
+-----------------------------------
+INTEGRATION REQUIREMENTS
+-----------------------------------
+
+1. Use Stellar SDK to interact with Soroban contract
+2. Handle wallet authentication (Freighter)
+3. Store actual files off-chain (IPFS or cloud)
+4. Store only metadata (hash, price, owner) on-chain
+5. Sync contract data with frontend in real-time
+
+-----------------------------------
+EXTRA FEATURES (HACKATHON WOW)
+-----------------------------------
+
+- Preview dataset before purchase
+- Rating and review system
+- Creator leaderboard
+- Download history
+- “Top earning datasets” section
+- Animated purchase success feedback
+
+-----------------------------------
+DISCLAIMER
+-----------------------------------
+
+Display:
+“All files are stored off-chain. Blockchain stores only metadata and transaction records. Users should verify data authenticity before purchase.”
+
+-----------------------------------
+GOAL
+-----------------------------------
+
+The final product should feel like a Web3 marketplace where data is treated as a monetizable asset with continuous earning potential.
+
+Focus on:
+- Clean smart contract design
+- Secure payment logic
+- Smooth and attractive UI
+- Real-world usability
+
+Output:
+- Soroban smart contract code (Rust)
+- Full React project structure
+- Integration logic (frontend ↔ contract)
